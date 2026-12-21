@@ -1,0 +1,1384 @@
+{
+  "products": [
+    {
+      "id": 0,
+      "sku": "MILK-2L",
+      "name": "Молоко 2 л",
+      "category": 0,
+      "kg": 2.1,
+      "fragile": false,
+      "places": 1,
+      "dimensions": "40 × 30 × 28 см"
+    },
+    {
+      "id": 1,
+      "sku": "RICE-1",
+      "name": "Рис",
+      "category": 0,
+      "kg": 1,
+      "fragile": false,
+      "places": 1,
+      "dimensions": "40 × 30 × 28 см"
+    },
+    {
+      "id": 2,
+      "sku": "TEA-25",
+      "name": "Чай",
+      "category": 0,
+      "kg": 0.3,
+      "fragile": false,
+      "places": 1,
+      "dimensions": "40 × 30 × 28 см"
+    },
+    {
+      "id": 3,
+      "sku": "JUICE-1",
+      "name": "Сок",
+      "category": 1,
+      "kg": 1.1,
+      "fragile": true,
+      "places": 1,
+      "dimensions": "40 × 30 × 28 см"
+    },
+    {
+      "id": 4,
+      "sku": "WATER-5",
+      "name": "Вода",
+      "category": 1,
+      "kg": 5,
+      "fragile": false,
+      "places": 1,
+      "dimensions": "40 × 30 × 28 см"
+    },
+    {
+      "id": 5,
+      "sku": "SOAP-3",
+      "name": "Мыло",
+      "category": 2,
+      "kg": 0.6,
+      "fragile": false,
+      "places": 1,
+      "dimensions": "40 × 30 × 28 см"
+    },
+    {
+      "id": 6,
+      "sku": "GEL-1",
+      "name": "Гель для стирки",
+      "category": 2,
+      "kg": 1.2,
+      "fragile": false,
+      "places": 1,
+      "dimensions": "40 × 30 × 28 см"
+    },
+    {
+      "id": 7,
+      "sku": "SALT-1",
+      "name": "Соль",
+      "category": 0,
+      "kg": 1,
+      "fragile": false,
+      "places": 1,
+      "dimensions": "40 × 30 × 28 см"
+    }
+  ],
+  "missions": [
+    {
+      "id": 0,
+      "title": "Первый день на складе",
+      "goal": "Пройдите путь от приёмки до отгрузки.",
+      "limit": 0,
+      "width": 22,
+      "depth": 14,
+      "tables": 1,
+      "gates": 1,
+      "start": 0,
+      "finish": 3,
+      "lots": [
+        {
+          "id": "P01",
+          "sku": 0,
+          "qty": 1,
+          "cell": 0,
+          "wrong": -1,
+          "damage": -1
+        },
+        {
+          "id": "P02",
+          "sku": 1,
+          "qty": 1,
+          "cell": 1,
+          "wrong": -1,
+          "damage": -1
+        },
+        {
+          "id": "P03",
+          "sku": 3,
+          "qty": 1,
+          "cell": 6,
+          "wrong": -1,
+          "damage": -1
+        }
+      ],
+      "bins": [
+        {
+          "address": "A-01-01",
+          "capacity": 4,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "A-02-01",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "A-03-01",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "A-01-02",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "A-02-02",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "A-03-02",
+          "capacity": 12,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "B-01-01",
+          "capacity": 4,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "B-02-01",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "B-03-01",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "B-01-02",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "B-02-02",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "B-03-02",
+          "capacity": 12,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        }
+      ],
+      "stock": [],
+      "orders": [
+        {
+          "id": "001",
+          "gate": 1,
+          "lines": [
+            {
+              "sku": 0,
+              "qty": 1,
+              "cell": 0
+            },
+            {
+              "sku": 1,
+              "qty": 1,
+              "cell": 1
+            }
+          ]
+        }
+      ],
+      "small": 4,
+      "large": 20
+    },
+    {
+      "id": 1,
+      "title": "Приёмка первой поставки",
+      "goal": "Сверьте 15 коробок по 5 SKU и составьте акт.",
+      "limit": 480,
+      "width": 10,
+      "depth": 8,
+      "tables": 0,
+      "gates": 0,
+      "start": 0,
+      "finish": 0,
+      "lots": [
+        {
+          "id": "P01",
+          "sku": 0,
+          "qty": 3,
+          "cell": -1,
+          "wrong": -1,
+          "damage": -1
+        },
+        {
+          "id": "P02",
+          "sku": 1,
+          "qty": 3,
+          "cell": -1,
+          "wrong": -1,
+          "damage": -1
+        },
+        {
+          "id": "P03",
+          "sku": 2,
+          "qty": 3,
+          "cell": -1,
+          "wrong": -1,
+          "damage": -1
+        },
+        {
+          "id": "P04",
+          "sku": 3,
+          "qty": 3,
+          "cell": -1,
+          "wrong": 1,
+          "damage": -1
+        },
+        {
+          "id": "P05",
+          "sku": 4,
+          "qty": 3,
+          "cell": -1,
+          "wrong": -1,
+          "damage": -1
+        }
+      ],
+      "bins": [],
+      "stock": [],
+      "orders": [],
+      "small": 4,
+      "large": 20
+    },
+    {
+      "id": 2,
+      "title": "Адресное хранение",
+      "goal": "Разместите 18 коробок по 6 адресам.",
+      "limit": 600,
+      "width": 24,
+      "depth": 16,
+      "tables": 0,
+      "gates": 0,
+      "start": 1,
+      "finish": 1,
+      "lots": [
+        {
+          "id": "P01",
+          "sku": 0,
+          "qty": 3,
+          "cell": 0,
+          "wrong": -1,
+          "damage": -1
+        },
+        {
+          "id": "P02",
+          "sku": 1,
+          "qty": 3,
+          "cell": 1,
+          "wrong": -1,
+          "damage": -1
+        },
+        {
+          "id": "P03",
+          "sku": 3,
+          "qty": 3,
+          "cell": 6,
+          "wrong": -1,
+          "damage": -1
+        },
+        {
+          "id": "P04",
+          "sku": 4,
+          "qty": 3,
+          "cell": 7,
+          "wrong": -1,
+          "damage": -1
+        },
+        {
+          "id": "P05",
+          "sku": 5,
+          "qty": 3,
+          "cell": 12,
+          "wrong": -1,
+          "damage": -1
+        },
+        {
+          "id": "P06",
+          "sku": 6,
+          "qty": 3,
+          "cell": 13,
+          "wrong": -1,
+          "damage": -1
+        }
+      ],
+      "bins": [
+        {
+          "address": "A-01-01",
+          "capacity": 4,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "A-02-01",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "A-03-01",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "A-01-02",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "A-02-02",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "A-03-02",
+          "capacity": 12,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "B-01-01",
+          "capacity": 4,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "B-02-01",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "B-03-01",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "B-01-02",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "B-02-02",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "B-03-02",
+          "capacity": 12,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "C-01-01",
+          "capacity": 4,
+          "allowed": [
+            2
+          ],
+          "safe": true
+        },
+        {
+          "address": "C-02-01",
+          "capacity": 6,
+          "allowed": [
+            2
+          ],
+          "safe": true
+        },
+        {
+          "address": "C-03-01",
+          "capacity": 8,
+          "allowed": [
+            2
+          ],
+          "safe": true
+        },
+        {
+          "address": "C-01-02",
+          "capacity": 6,
+          "allowed": [
+            2
+          ],
+          "safe": false
+        },
+        {
+          "address": "C-02-02",
+          "capacity": 8,
+          "allowed": [
+            2
+          ],
+          "safe": false
+        },
+        {
+          "address": "C-03-02",
+          "capacity": 12,
+          "allowed": [
+            2
+          ],
+          "safe": false
+        }
+      ],
+      "stock": [
+        {
+          "sku": 0,
+          "qty": 1,
+          "cell": 0
+        },
+        {
+          "sku": 2,
+          "qty": 3,
+          "cell": 2
+        },
+        {
+          "sku": 4,
+          "qty": 2,
+          "cell": 7
+        },
+        {
+          "sku": 6,
+          "qty": 3,
+          "cell": 13
+        }
+      ],
+      "orders": [],
+      "small": 4,
+      "large": 20
+    },
+    {
+      "id": 3,
+      "title": "Срочная комплектация",
+      "goal": "Соберите и упакуйте 3 заказа из 24 единиц.",
+      "limit": 720,
+      "width": 28,
+      "depth": 18,
+      "tables": 3,
+      "gates": 0,
+      "start": 2,
+      "finish": 2,
+      "lots": [],
+      "bins": [
+        {
+          "address": "A-01-01",
+          "capacity": 4,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "A-02-01",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "A-03-01",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "A-01-02",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "A-02-02",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "A-03-02",
+          "capacity": 12,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "B-01-01",
+          "capacity": 4,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "B-02-01",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "B-03-01",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "B-01-02",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "B-02-02",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "B-03-02",
+          "capacity": 12,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "C-01-01",
+          "capacity": 4,
+          "allowed": [
+            2
+          ],
+          "safe": true
+        },
+        {
+          "address": "C-02-01",
+          "capacity": 6,
+          "allowed": [
+            2
+          ],
+          "safe": true
+        },
+        {
+          "address": "C-03-01",
+          "capacity": 8,
+          "allowed": [
+            2
+          ],
+          "safe": true
+        },
+        {
+          "address": "C-01-02",
+          "capacity": 6,
+          "allowed": [
+            2
+          ],
+          "safe": false
+        },
+        {
+          "address": "C-02-02",
+          "capacity": 8,
+          "allowed": [
+            2
+          ],
+          "safe": false
+        },
+        {
+          "address": "C-03-02",
+          "capacity": 12,
+          "allowed": [
+            2
+          ],
+          "safe": false
+        },
+        {
+          "address": "D-01-01",
+          "capacity": 4,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "D-02-01",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "D-03-01",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "D-01-02",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "D-02-02",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "D-03-02",
+          "capacity": 12,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        }
+      ],
+      "stock": [
+        {
+          "sku": 0,
+          "qty": 4,
+          "cell": 0
+        },
+        {
+          "sku": 1,
+          "qty": 4,
+          "cell": 1
+        },
+        {
+          "sku": 3,
+          "qty": 4,
+          "cell": 6
+        },
+        {
+          "sku": 4,
+          "qty": 4,
+          "cell": 7
+        },
+        {
+          "sku": 5,
+          "qty": 4,
+          "cell": 12
+        },
+        {
+          "sku": 6,
+          "qty": 4,
+          "cell": 13
+        },
+        {
+          "sku": 2,
+          "qty": 3,
+          "cell": 3
+        },
+        {
+          "sku": 7,
+          "qty": 4,
+          "cell": 19
+        }
+      ],
+      "orders": [
+        {
+          "id": "301",
+          "gate": 1,
+          "lines": [
+            {
+              "sku": 0,
+              "qty": 2,
+              "cell": 0
+            },
+            {
+              "sku": 1,
+              "qty": 2,
+              "cell": 1
+            },
+            {
+              "sku": 3,
+              "qty": 2,
+              "cell": 6
+            },
+            {
+              "sku": 4,
+              "qty": 2,
+              "cell": 7
+            }
+          ]
+        },
+        {
+          "id": "302",
+          "gate": 1,
+          "lines": [
+            {
+              "sku": 3,
+              "qty": 2,
+              "cell": 6
+            },
+            {
+              "sku": 4,
+              "qty": 2,
+              "cell": 7
+            },
+            {
+              "sku": 5,
+              "qty": 2,
+              "cell": 12
+            },
+            {
+              "sku": 6,
+              "qty": 2,
+              "cell": 13
+            }
+          ]
+        },
+        {
+          "id": "303",
+          "gate": 1,
+          "lines": [
+            {
+              "sku": 0,
+              "qty": 2,
+              "cell": 0
+            },
+            {
+              "sku": 1,
+              "qty": 2,
+              "cell": 1
+            },
+            {
+              "sku": 5,
+              "qty": 2,
+              "cell": 12
+            },
+            {
+              "sku": 6,
+              "qty": 2,
+              "cell": 13
+            }
+          ]
+        }
+      ],
+      "small": 4,
+      "large": 20
+    },
+    {
+      "id": 4,
+      "title": "Полная складская смена",
+      "goal": "Проверьте 20 коробок и отгрузите 4 заказа.",
+      "limit": 1080,
+      "width": 32,
+      "depth": 22,
+      "tables": 2,
+      "gates": 2,
+      "start": 0,
+      "finish": 3,
+      "lots": [
+        {
+          "id": "P01",
+          "sku": 0,
+          "qty": 4,
+          "cell": 0,
+          "wrong": 2,
+          "damage": -1
+        },
+        {
+          "id": "P02",
+          "sku": 1,
+          "qty": 3,
+          "cell": 1,
+          "wrong": -1,
+          "damage": -1
+        },
+        {
+          "id": "P03",
+          "sku": 3,
+          "qty": 3,
+          "cell": 6,
+          "wrong": -1,
+          "damage": -1
+        },
+        {
+          "id": "P04",
+          "sku": 4,
+          "qty": 3,
+          "cell": 7,
+          "wrong": -1,
+          "damage": -1
+        },
+        {
+          "id": "P05",
+          "sku": 5,
+          "qty": 4,
+          "cell": 12,
+          "wrong": -1,
+          "damage": 3
+        },
+        {
+          "id": "P06",
+          "sku": 6,
+          "qty": 3,
+          "cell": 13,
+          "wrong": -1,
+          "damage": -1
+        }
+      ],
+      "bins": [
+        {
+          "address": "A-01-01",
+          "capacity": 4,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "A-02-01",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "A-03-01",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "A-01-02",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "A-02-02",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "A-03-02",
+          "capacity": 12,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "B-01-01",
+          "capacity": 4,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "B-02-01",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "B-03-01",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "B-01-02",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "B-02-02",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "B-03-02",
+          "capacity": 12,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "C-01-01",
+          "capacity": 4,
+          "allowed": [
+            2
+          ],
+          "safe": true
+        },
+        {
+          "address": "C-02-01",
+          "capacity": 6,
+          "allowed": [
+            2
+          ],
+          "safe": true
+        },
+        {
+          "address": "C-03-01",
+          "capacity": 8,
+          "allowed": [
+            2
+          ],
+          "safe": true
+        },
+        {
+          "address": "C-01-02",
+          "capacity": 6,
+          "allowed": [
+            2
+          ],
+          "safe": false
+        },
+        {
+          "address": "C-02-02",
+          "capacity": 8,
+          "allowed": [
+            2
+          ],
+          "safe": false
+        },
+        {
+          "address": "C-03-02",
+          "capacity": 12,
+          "allowed": [
+            2
+          ],
+          "safe": false
+        },
+        {
+          "address": "D-01-01",
+          "capacity": 4,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "D-02-01",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "D-03-01",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "D-01-02",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "D-02-02",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "D-03-02",
+          "capacity": 12,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "E-01-01",
+          "capacity": 4,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "E-02-01",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "E-03-01",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": true
+        },
+        {
+          "address": "E-01-02",
+          "capacity": 6,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "E-02-02",
+          "capacity": 8,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "E-03-02",
+          "capacity": 12,
+          "allowed": [
+            0,
+            1
+          ],
+          "safe": false
+        },
+        {
+          "address": "F-01-01",
+          "capacity": 4,
+          "allowed": [
+            2
+          ],
+          "safe": true
+        },
+        {
+          "address": "F-02-01",
+          "capacity": 6,
+          "allowed": [
+            2
+          ],
+          "safe": true
+        },
+        {
+          "address": "F-03-01",
+          "capacity": 8,
+          "allowed": [
+            2
+          ],
+          "safe": true
+        },
+        {
+          "address": "F-01-02",
+          "capacity": 6,
+          "allowed": [
+            2
+          ],
+          "safe": false
+        },
+        {
+          "address": "F-02-02",
+          "capacity": 8,
+          "allowed": [
+            2
+          ],
+          "safe": false
+        },
+        {
+          "address": "F-03-02",
+          "capacity": 12,
+          "allowed": [
+            2
+          ],
+          "safe": false
+        }
+      ],
+      "stock": [
+        {
+          "sku": 1,
+          "qty": 1,
+          "cell": 1
+        },
+        {
+          "sku": 4,
+          "qty": 1,
+          "cell": 7
+        },
+        {
+          "sku": 7,
+          "qty": 3,
+          "cell": 18
+        },
+        {
+          "sku": 2,
+          "qty": 4,
+          "cell": 25
+        },
+        {
+          "sku": 5,
+          "qty": 3,
+          "cell": 31
+        }
+      ],
+      "orders": [
+        {
+          "id": "401",
+          "gate": 1,
+          "lines": [
+            {
+              "sku": 0,
+              "qty": 3,
+              "cell": 0
+            },
+            {
+              "sku": 1,
+              "qty": 2,
+              "cell": 1
+            }
+          ]
+        },
+        {
+          "id": "402",
+          "gate": 2,
+          "lines": [
+            {
+              "sku": 3,
+              "qty": 3,
+              "cell": 6
+            },
+            {
+              "sku": 4,
+              "qty": 2,
+              "cell": 7
+            }
+          ]
+        },
+        {
+          "id": "403",
+          "gate": 1,
+          "lines": [
+            {
+              "sku": 5,
+              "qty": 3,
+              "cell": 12
+            },
+            {
+              "sku": 6,
+              "qty": 2,
+              "cell": 13
+            }
+          ]
+        },
+        {
+          "id": "404",
+          "gate": 2,
+          "lines": [
+            {
+              "sku": 1,
+              "qty": 2,
+              "cell": 1
+            },
+            {
+              "sku": 4,
+              "qty": 2,
+              "cell": 7
+            },
+            {
+              "sku": 6,
+              "qty": 1,
+              "cell": 13
+            }
+          ]
+        }
+      ],
+      "small": 4,
+      "large": 20
+    }
+  ]
+}
